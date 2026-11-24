@@ -1,3 +1,10 @@
+## [2.8.8](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.7...v2.8.8) (2026-11-24)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan-deprecation-rules to ^2.0.6 ([4d3e525](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/4d3e525b309dbde246b49ff27fb59b33ccb4cb8c))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.365-8.5 ([28cf3fb](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/28cf3fb3018afdb9653da11f2f2a98cb82175f81))
+
 ## [2.8.7](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.6...v2.8.7) (2026-11-20)
 
 ### :repeat: Chores
