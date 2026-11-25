@@ -1,3 +1,9 @@
+## [2.8.9](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.8...v2.8.9) (2026-11-25)
+
+### :repeat: Chores
+
+* **deps:** update dependency ergebnis/composer-normalize to ^2.59.0 ([fecface](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/fecfacedd920a672ced90590272377daae5481d4))
+
 ## [2.8.8](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.7...v2.8.8) (2026-11-24)
 
 ### :repeat: Chores
