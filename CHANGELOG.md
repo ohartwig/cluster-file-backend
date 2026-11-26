@@ -1,3 +1,9 @@
+## [2.8.10](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.9...v2.8.10) (2026-11-26)
+
+### :bug: Fixes
+
+* **deps:** update dependency justinrainbow/json-schema to ^6.15.1 ([dcf284d](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/dcf284df6dc73edfae8c6087db6a7f6dcc5d1c93))
+
 ## [2.8.9](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.8...v2.8.9) (2026-11-25)
 
 ### :repeat: Chores
