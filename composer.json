@@ -30,7 +30,7 @@
     "require": {
         "php": "^8.5.12",
         "ext-hash": "*",
-        "justinrainbow/json-schema": "^6.15.1",
+        "justinrainbow/json-schema": "^6.16.0",
         "typo3/cms-core": "^14.3"
     },
     "require-dev": {
