@@ -1,3 +1,10 @@
+## [2.8.12](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.11...v2.8.12) (2026-12-03)
+
+### :repeat: Chores
+
+* **deps:** update dependency deptrac/deptrac to ^4.7.3 ([03f59e9](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/03f59e962dff19722880b27d5785d5211f7d5ba6))
+* **deps:** update lefthook hook images ([286d934](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/286d9340b5be71aa5b8522d9bc5105f614dc3fdf))
+
 ## [2.8.11](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.10...v2.8.11) (2026-11-28)
 
 ### :bug: Fixes
