@@ -1,3 +1,9 @@
+## [2.8.13](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.12...v2.8.13) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan-deprecation-rules to ^2.0.7 ([9c41b0d](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/9c41b0d35e6622b3a142b208ab27d20c8234b1af))
+
 ## [2.8.12](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.11...v2.8.12) (2026-12-03)
 
 ### :repeat: Chores
