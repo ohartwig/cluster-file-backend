@@ -1,3 +1,14 @@
+## [2.8.15](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.14...v2.8.15) (2026-12-14)
+
+### :white_check_mark: Tests
+
+* declare the no-throw flush test with #[DoesNotPerformAssertions] ([6e468f4](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/6e468f4a6286253c8a2c29f1929e9690dd803751))
+
+### :repeat: Chores
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.20-8.5 ([21c5f40](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/21c5f4067349981631b88cf1de0a70ce01ab71c0))
+* **deps:** update lefthook hook images ([e5ed37d](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/e5ed37d5ad573336239cf89ff10d6c9e86cdc15c))
+
 ## [2.8.14](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.13...v2.8.14) (2026-12-05)
 
 ### :repeat: Chores
