@@ -17,6 +17,7 @@ use Moselwal\Typo3ClusterCache\Tests\Support\FakeClock;
 use Moselwal\Typo3ClusterCache\Tests\Support\FakeMetadataFrontend;
 use Moselwal\Typo3ClusterCache\Tests\Support\FakeMetrics;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 use TYPO3\CMS\Core\Cache\CacheManager;
@@ -401,14 +402,13 @@ final class ClusterFileBackendTest extends TestCase
      * not happen. The assertion is therefore the absence of a throw.
      */
     #[Test]
+    #[DoesNotPerformAssertions]
     public function aFailingMetadataCacheDoesNotBreakAFlush(): void
     {
         $backend = $this->backend();
         $backend->set('entry-a', 'a', ['pageId_5']);
 
         $this->metadataFrontend->offline = true;
-
-        $this->expectNotToPerformAssertions();
 
         $backend->flushByTag('pageId_5');
         $backend->flushByTags(['pageId_5']);
