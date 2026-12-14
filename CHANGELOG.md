@@ -1,3 +1,9 @@
+## [2.8.16](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.15...v2.8.16) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpunit/phpunit to ^13.5.2 ([9a60edc](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/9a60edca6087a7208c1728745589952ff09c5fbb))
+
 ## [2.8.15](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.14...v2.8.15) (2026-12-14)
 
 ### :white_check_mark: Tests
