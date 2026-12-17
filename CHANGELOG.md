@@ -1,3 +1,14 @@
+## [2.8.17](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.16...v2.8.17) (2026-12-17)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([b18f527](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/b18f527f6359eabdcbcaae896b039d9387988d86))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpunit/phpunit to ^13.5.4 ([7236e67](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/7236e67a0db8082cc8034595dc69cb3f187e02a3))
+* **deps:** update lefthook hook images ([90babd1](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/commit/90babd1c27c04725c4ec80c4136b61597593428d))
+
 ## [2.8.16](https://git.ole-hartwig.eu/development/moselwal/cluster-file-backend/compare/v2.8.15...v2.8.16) (2026-12-14)
 
 ### :repeat: Chores
